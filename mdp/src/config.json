@@ -1,0 +1,6 @@
+{
+  "headless": true,
+  "save_output": true,
+  "output_dir": "outputs",
+  "use_camera": true
+}
